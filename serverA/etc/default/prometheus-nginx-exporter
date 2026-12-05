@@ -1,0 +1,1 @@
+ARGS="--nginx.scrape-uri=http://127.0.0.1:7443/basic_status --web.listen-address=127.0.0.1:9113"

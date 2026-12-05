@@ -1,0 +1,45 @@
+{
+  "host": "serverA",
+  "ip": [
+    "10.0.2.15"
+  ],
+  "packages": {
+    "nginx": "1.28.3-2ubuntu1.14",
+    "prometheus-nginx-exporter": "1.5.1-1",
+    "prometheus-nginxlog-exporter": "1.11.0",
+    "prometheus": "2.53.5+ds1-3",
+    "grafana": "13.3.2"
+  },
+  "services": {
+    "nginx": "active",
+    "prometheus-nginx-exporter": "active",
+    "prometheus-nginxlog-exporter": "active",
+    "prometheus": "active",
+    "grafana-server": "active"
+  },
+  "targets": {
+    "nginx-log": {
+      "url": "http://127.0.0.1:4040/metrics",
+      "health": "up"
+    },
+    "nginx-status": {
+      "url": "http://127.0.0.1:9113/metrics",
+      "health": "up"
+    }
+  },
+  "exporters": {
+    "prometheus-nginx-exporter": {
+      "user": "nginx",
+      "group": "nginx",
+      "supplementary_groups": []
+    },
+    "prometheus-nginxlog-exporter": {
+      "user": "nginx",
+      "group": "nginx",
+      "supplementary_groups": [
+        "adm"
+      ]
+    }
+  },
+  "grafana_source_health": "OK"
+}
