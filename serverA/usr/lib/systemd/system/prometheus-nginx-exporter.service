@@ -4,6 +4,8 @@ Documentation=https://github.com/nginx/nginx-prometheus-exporter man:prometheus-
 After=network.target nginx.service
 
 [Service]
+User=nginx
+Group=nginx
 Restart=on-failure
 User=prometheus
 EnvironmentFile=/etc/default/prometheus-nginx-exporter
