@@ -3,8 +3,11 @@ Description=NGINX metrics exporter for Prometheus
 After=network-online.target
 
 [Service]
+User=nginx
+Group=nginx
 ExecStart=/usr/sbin/prometheus-nginxlog-exporter -config-file /etc/prometheus-nginxlog-exporter.hcl
 Restart=always
+RestrtSec=3
 ProtectSystem=full
 CapabilityBoundingSet=
 
