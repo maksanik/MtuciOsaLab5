@@ -5,3 +5,7 @@
 Конфиги лежат в папке serverA, скриншоты и результаты проверки — в verification.
 
 [Запуск тестового трафика с clientB](clientB/README.md)
+
+## Проверка
+Prometheus собирает метрики NGINX.
+Grafana использует Prometheus как источник данных.
