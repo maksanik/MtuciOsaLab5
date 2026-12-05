@@ -3,3 +3,5 @@
 На serverA работают NGINX, nginx-exporter, nginx-log-exporter, Prometheus и Grafana. С clientB отправляем тестовые запросы.
 
 Конфиги лежат в папке serverA, скриншоты и результаты проверки — в verification.
+
+[Запуск тестового трафика с clientB](clientB/README.md)
